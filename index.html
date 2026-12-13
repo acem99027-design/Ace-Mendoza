@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>My Academic Portfolio | Ace P. Mendoza</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Roboto,Arial,sans-serif;background:#fff;color:#222;line-height:1.75;font-size:17px}
+#menuBtn{position:fixed;top:14px;left:14px;z-index:30;width:42px;height:39px;background:#1e3a8a;color:#fff;border:0;border-radius:8px;font-size:24px;line-height:1;cursor:pointer}
+#menu{position:fixed;top:0;left:-270px;width:250px;height:100%;background:#1e3a8a;z-index:25;padding:70px 14px 14px;transition:left .25s}
+#menu.open{left:0}
+#menu a{display:block;color:#fff;text-decoration:none;padding:.75rem .4rem;border-bottom:1px solid rgba(255,255,255,.25)}
+header{text-align:center;padding:78px 16px 22px;border-bottom:3px solid #1e3a8a;background:#fff}
+header h1{margin:0;color:#1e3a8a;font-size:26px;letter-spacing:1px;text-transform:uppercase;font-weight:700}
+header h2{margin:18px 0 10px;color:#0f7a62;font-size:20px;font-weight:700}
+header p{margin:0;color:#666}
+main{padding:14px;background:#fff}
+.welcome{background:#f8fafc;border:1px solid #e3e9f3;border-left:6px solid #1e3a8a;border-radius:18px;padding:22px 18px;text-align:center;margin:12px 0 18px}
+.welcome h2{margin:0 0 8px;color:#1e3a8a;font-size:25px;font-weight:700}
+.welcome p{margin:6px 0;color:#555}
+.btn{display:inline-block;margin-top:12px;background:#1e3a8a;color:#fff;text-decoration:none;padding:13px 30px;border-radius:8px;font-weight:700}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px}
+.stat{background:#fff;border:1px solid #dbe6fb;border-radius:14px;padding:22px 8px;text-align:center;color:#666}
+.stat b{display:block;font-size:30px;color:#1e3a8a;font-weight:700;line-height:1.3;margin-bottom:6px}
+section{background:#fff;border:1px solid #e3e9f3;border-radius:18px;padding:20px 16px;margin:0 0 26px;box-shadow:0 4px 14px rgba(30,58,138,.07)}
+section h2{margin:0 0 22px;padding-bottom:12px;border-bottom:3px solid #0f7a62;color:#1e3a8a;font-size:22px;font-weight:700;text-transform:uppercase}
+.note{background:#f8fafc;border-left:6px solid #0f7a62;padding:20px 22px;font-size:18px}
+table{width:100%;border-collapse:collapse;font-size:17px;line-height:1.6}
+th,td{border:1px solid #c5d0e0;padding:10px 14px;text-align:left;vertical-align:top}
+th{background:#edf2ff;color:#1e3a8a;font-weight:700}
+tr:nth-child(odd) td{background:#fff}
+tr:nth-child(even) td{background:#f8fafc}
+.reflect{border:1px solid #d9e1ef;border-radius:10px;padding:22px 22px;font-size:19px;line-height:1.9;margin:0}
+footer{text-align:center;color:#666;padding:10px 16px 28px;font-size:15px}
+@media(min-width:760px){main{max-width:820px;margin:0 auto}}
+</style>
+</head>
+<body>
+
+<button id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+<nav id="menu" aria-label="Portfolio sections">
+  <a href="#home">1. Home</a>
+  <a href="#about">2. About Me</a>
+  <a href="#accomplishments">3. Academic Accomplishments</a>
+  <a href="#projects">4. My Projects</a>
+  <a href="#skills">5. My Skills</a>
+  <a href="#reflection">6. My Reflection</a>
+</nav>
+
+<header>
+  <h1>My Academic Portfolio</h1>
+  <h2>Introduction to Computing</h2>
+  <p>A collection of my learning experiences, projects, and skills</p>
+</header>
+
+<main>
+  <div class="welcome">
+    <h2>Welcome, I'm Ace!</h2>
+    <p>Bachelor of Science in Entertainment and Multimedia Computing</p>
+    <p>1st Year College | Section 1-B</p>
+    <a class="btn" href="#home">Explore My Portfolio</a>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b>03</b>Academic Activities</div>
+    <div class="stat"><b>02</b>Projects</div>
+    <div class="stat"><b>03</b>Skills</div>
+    <div class="stat"><b>06</b>Portfolio Sections</div>
+  </div>
+
+  <section id="home">
+    <h2>1. Home</h2>
+    <div class="note">Welcome to my academic portfolio. This website showcases my personal information, academic accomplishments, projects, and skills developed throughout my learning journey in Introduction to Computing.</div>
+  </section>
+
+  <section id="about">
+    <h2>2. About Me</h2>
+    <table>
+      <tr><th>Personal Information</th><th>Details</th></tr>
+      <tr><td>Full Name</td><td>Ace P. Mendoza</td></tr>
+      <tr><td>Course</td><td>Bachelor of Science in Entertainment and Multimedia Computing</td></tr>
+      <tr><td>Year Level</td><td>1st Year College</td></tr>
+      <tr><td>Section</td><td>1-B</td></tr>
+      <tr><td>School</td><td>State University of Northern Negros</td></tr>
+      <tr><td>Subject</td><td>Introduction to Computing</td></tr>
+    </table>
+  </section>
+
+  <section id="accomplishments">
+    <h2>3. Academic Accomplishments</h2>
+    <table>
+      <tr><th>Activities</th><th>Description</th></tr>
+      <tr><td>Animation Exercise</td><td>Practice Basic Animation.</td></tr>
+      <tr><td>Learn more about arts</td><td>I study about anatomy and perspective.</td></tr>
+      <tr><td>Programming excercise</td><td>Learn basics code using python language.</td></tr>
+    </table>
+  </section>
+
+  <section id="projects">
+    <h2>4. My Projects</h2>
+    <table>
+      <tr><th>Project Title</th><th>Description</th><th>Technology</th></tr>
+      <tr><td>Student Grade Spreadsheet</td><td>A spreadsheet for organizing student grades.</td><td>Microsoft Excel</td></tr>
+      <tr><td>Personal Website</td><td>A simple website showcasing my portfolio.</td><td>HTML</td></tr>
+    </table>
+  </section>
+
+  <section id="skills">
+    <h2>5. My Skills</h2>
+    <table>
+      <tr><th>Skills</th><th>Description</th></tr>
+      <tr><td>HTML</td><td>Drawing.</td></tr>
+      <tr><td>CSS</td><td>Create basics Animation.</td></tr>
+      <tr><td>Python</td><td>Painting</td></tr>
+    </table>
+  </section>
+
+  <section id="reflection">
+    <h2>6. My Reflection</h2>
+    <p class="reflect">I learn from my mistake so I make more mistake but a little improvement, I learned every basics function about computer, code, Animation. So I can't wait next sem or year to make more mistake so I can learn more from mistake.</p>
+  </section>
+</main>
+
+<footer>&copy; 2026 Ace P. Mendoza</footer>
+
+<script>
+var btn=document.getElementById('menuBtn'),menu=document.getElementById('menu');
+btn.addEventListener('click',function(){
+  var o=menu.classList.toggle('open');
+  btn.setAttribute('aria-expanded',o);
+});
+menu.addEventListener('click',function(e){
+  if(e.target.tagName==='A'){menu.classList.remove('open');btn.setAttribute('aria-expanded','false');}
+});
+</script>
+</body>
+</html>
